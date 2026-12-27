@@ -336,7 +336,7 @@ Object.assign(window.CAMPAIGN.creatures, {
     portrait: "art/generated/obatala-portrait.webp",
     role: "Krull's mount, the elder adult dragon that calls the halt",
     source: { page: "bestiary", name: "Adult White Dragon", src: "MM" },
-    homebrew: "Elder adult: canon adult white, buffed above the four tower dragons (CR 14–17) so his 'ENOUGH!' lands; built for a party of 3 (L12 then; now L14, checked 2026-11-08: no change) + allies + the Lady Vengeance's force cannons.",
+    homebrew: "Elder adult: canon adult white, buffed above the four tower dragons (CR 14–17) so his 'ENOUGH!' lands; built for a party of 3 (L12 then; now L14, checked 2026-11-08: no change; raised 2026-12-27 for level 15 with Krull aboard: 350 HP, Legendary Resistance 3/day) + allies + the Lady Vengeance's force cannons.",
     description: "A huge white dragon, older and far heavier than the four in the spires: broad, low and thick-necked, built like a glacier rather than a spear. With age his scales have lost their glossy white for the pale grey and faint blue of old ice, and Avernus has stained them darker with ash and soot. He is always melting: icicles grow from his jaw and the trailing edges of his wings and drip as fast as they form, and steam rolls off his back. One great horn sweeps back on his left. The right is a stump, capped in carved bronze. On his back sits Krull's saddle: a lacquered howdah hung with chains and charms, with a small gilded shrine to Tiamat on top. Frost spreads wherever he lands and melts at once into mud.",
     roleplay: [
       "Lore (Monster Manual, white dragons): the most bestial of the chromatics. They run on instinct and on memory, and a white dragon never forgets a slight. Cold lands, frozen hoards, little talk. Obatala is that beast, made loyal. His silhouette: the wide grey mass with a shrine on its back.",
@@ -353,7 +353,7 @@ Object.assign(window.CAMPAIGN.creatures, {
     npc: false,
     sizeType: "Huge dragon, chaotic evil",
     ac: 19, acNote: "natural armor",
-    hp: 287, hpFormula: "23d12 + 138",
+    hp: 350, hpFormula: "28d12 + 168",
     speed: "40 ft., burrow 30 ft., fly 80 ft., swim 40 ft.",
     init: 12,   // 2024 MM: initiative expertise
     abilities: { str: 24, dex: 10, con: 22, int: 8, wis: 12, cha: 14 },
@@ -364,7 +364,7 @@ Object.assign(window.CAMPAIGN.creatures, {
     cr: "18", xp: 20000, pb: 6,
     traits: [
       { name: "Ice Walk", text: "Moves across ice and snow without a check; difficult terrain from ice or snow costs him no extra movement." },
-      { name: "Legendary Resistance (2/Day)", text: "If Obatala fails a save, he can choose to succeed instead." },
+      { name: "Legendary Resistance (3/Day)", text: "If Obatala fails a save, she can choose to succeed instead." },
       { name: "Rimeground (homebrew)", art: "art/generated/obatala-rimeground.webp", video: "art/generated/obatala-rimeground.mp4", text: "Where Obatala lands, the ground within 20 ft. of him freezes, then melts into deep, steaming mud at the start of his next turn. That ground is difficult terrain for the rest of the fight. He ignores it." }
     ],
     actions: [
