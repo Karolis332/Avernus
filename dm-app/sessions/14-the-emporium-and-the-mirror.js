@@ -674,7 +674,7 @@
           { t: "p", text: "When it rings depends on the puzzle: dawn by default, later if they bought hours, or never for them if they left first. The moment the wards fold, everything outside the ship is open ground." },
           { t: "h", text: "Who Is Outside" },
           { t: "list", items: [
-            "{@c arkhan-the-cruel|Arkhan} on {@c mirelle|Vermilius}, {@c krull|Krull} on {@c obatala|Obatala} (Krull's place is the DM's call), and {@c skarrix|Slarkas} overhead: all three dragons waiting just outside the wards, in sight of the Emporium. They come down on a moored ship or a party on open ground.",
+            "{@c arkhan-the-cruel|Arkhan} on {@c mirelle|Vermilius}, {@c krull|Krull} on {@c obatala|Obatala}, and {@c skarrix|Slarkas} overhead: all three dragons waiting just outside the wards, in sight of the Emporium. They come down on a moored ship or a party on open ground.",
             "Three {@c narzugon|narzugons} at the jetty. They ride for the gangplank.",
             "Bounty hunters from the floor: a warlord's captain and two cambions. They follow the riders and loot what the riders kill.",
             "The ice road to the Mirror is empty: Vermilius is with Arkhan. Her Honeyed Voice comes across the ward line instead (a Pull save for Or'Henn before they leave)."
@@ -865,7 +865,7 @@
           ], notes: "Only if the party strikes the Mirror, Rigorath or the escort. Deadly on its own (4 x CR 14 + CR 9). They defend the glass and call Rigorath back through it. If the party is quiet, they never act." },
           { t: "encounter", id: "arkhans-moment", title: "D. Arkhan's Moment", combatants: [
             { c: "arkhan-the-cruel", n: 1 }, { c: "krull", n: 1 }, { c: "obatala", n: 1 }, { c: "skarrix", n: 1 }, { c: "mirelle", n: 1 }
-          ], notes: "Only when the party is below half strength or leaves the shelf (or on open ground anywhere after the wards). He lands behind them, between them and the ship, on Vermilius. Krull: blade barrier across the way back (drop Krull if he is not with Arkhan tonight). Slarkas stays in the air. Obatala on the ground. Vermilius lands near Or'Henn and stays there: she is the dragon he might ask. Three dragons is a lot: if the party is already hurt, Arkhan opens by talking, not attacking. The escort keeps Arkhan 60 ft. from the glass. If it turns: he teleports home with Krull." },
+          ], notes: "Only when the party is below half strength or leaves the shelf (or on open ground anywhere after the wards). He lands behind them, between them and the ship, on Vermilius. Krull: blade barrier across the way back. Slarkas stays in the air. Obatala on the ground. Vermilius lands near Or'Henn and stays there: she is the dragon he might ask. Three dragons is a lot: if the party is already hurt, Arkhan opens by talking, not attacking. The escort keeps Arkhan 60 ft. from the glass. If it turns: he teleports home with Krull." },
           { t: "h", text: "The Slayer, at the Table" },
           { t: "steps", items: [
             "When Dumal hits 0, stop. Read the Slayer's description. Say: 'This is what he bought.'",
