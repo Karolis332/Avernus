@@ -376,10 +376,10 @@
       // ---------------------------------------------------------------
       "arkhan-the-cruel": Object.assign({}, base("arkhan-the-cruel"), {
         tactics: [
-          "Session 14. He has lost two dragons to this party and will not lose a third to haste. He bought Mahadi's three clauses a day before the party arrived and now he waits in the clouds over the Styx with Krull on Obatala and Slarkas, for the bell.",
+          "Session 14. He has lost two dragons to this party and will not lose a third to haste. He bought Mahadi's three clauses a day before the party arrived and now he waits just outside the wards, on Vermilius, with Krull on Obatala and Slarkas overhead, for the party to leave. Three dragons, all in sight of the Emporium.",
           "He does not attack the Emporium, the ship under way, or the Mirror's shelf uninvited. He attacks a tired party on open ice, or a ship moored under a fallen ward.",
           "If the debt was called and Or'Henn walked to the ward's edge: Arkhan makes Tiamat's offer himself, politely, the Pull save at DC 10 + Pull + 2. He does not grab him. He wants him to ask.",
-          "At the Mirror he lands only if the party is below half strength or when they leave the shelf. He lands behind them, between them and the ship. Krull casts blade barrier across the way back. Slarkas takes the sky; Obatala, the ground; Vermilius holds the road.",
+          "At the Mirror he lands only if the party is below half strength or when they leave the shelf. He lands behind them, between them and the ship. Krull casts blade barrier across the way back. Slarkas takes the sky; Obatala, the ground; Arkhan fights from Vermilius's back, and she stays close to Or'Henn.",
           "Rigorath's escort will not let him near the glass. He does not care about the glass. 'The druid and the priest. The rest of you, I have no further use for.' Still true.",
           "If the fight turns: teleport home with Krull and whoever is standing. He brings the fallen back with revivify. He did it for a manticore; he will do it for a dragon's rider, not for a dragon."
         ]
@@ -405,9 +405,9 @@
       }),
       "mirelle": Object.assign({}, base("mirelle"), {
         tactics: [
-          "Session 14: she holds the ice road between the Emporium and the Mirror, in the fog, out of sight. A party on foot meets her; a flying ship passes over her.",
-          "She does not fight on the road. She talks. Honeyed Voice: 'He is tired, your druid. I could carry him. Just ask.' Pull save for Or'Henn, DC 10 + Pull.",
-          "She rejoins Arkhan only when he lands. Until then she is a voice in the fog."
+          "Session 14 (DM, at the table): she waits with Arkhan just outside the wards, Arkhan on her back, in plain sight of the Emporium. Not on the ice road.",
+          "Before any fight she talks, across the ward line or from the air. Honeyed Voice: 'He is tired, your druid. I could carry him. Just ask.' Pull save for Or'Henn, DC 10 + Pull. She is the dragon Arkhan wants Or'Henn to ask: she carries his handprint, the vessel mark.",
+          "In a fight she lands near Or'Henn and stays there, close enough to hear him if he asks. She does not try to kill him."
         ]
       })
     },
@@ -431,7 +431,7 @@
             ["{@b Kreeg's fate}", "Alive: dropped into the barge's hold by his Escape Clause. Ask the players what they did with him.", "A living signer can unsign Elturel's contract (the Mirror's first answer). The 'Void it' counter to clause 1 needs his Ledger or a copy sworn by its signer."],
             ["{@b Kreeg's cabin}", "Taken, if they searched the barge: Kreeg's Ledger, the High Overseer's Ring, the contract copy, 30 soul coins.", "The Ledger returns one memory a day (Ninefingers' table takes them). The coins are tonight's budget."],
             ["{@b Lulu}", "Taken by Zariel's riders at the end of Session 12; held in the Basalt Citadel.", "Who objects to soul coins at the Mirror (Lulu or Moonkite), the hag's interest in her memories, the Mirror's answer to 'Where is Lulu?'."],
-            ["{@b Or'Henn's Pull and gold scales}", "Read them off the Curse tracker (header button 🐉 Curse). If it was never set, set it now.", "Three Pull saves tonight: Vermilius, the hag's card, Arkhan at the ward's edge (DC 10 + Pull + 2). Pull 6 or higher adds +2 to the hunt roll."],
+            ["{@b Or'Henn's Pull and gold scales}", "Read them off the Curse tracker (header button 🐉 Curse). If it was never set, set it now.", "Three Pull saves tonight: Vermilius (across the ward line), the hag's card, Arkhan at the ward's edge (DC 10 + Pull + 2). Pull 6 or higher adds +2 to the hunt roll."],
             ["{@b Soul coins}", "Count them aloud with the players.", "The debt (15), hours of bell (2 each), Mirror answers (5 each), the Soul Pit. The best counters cost coins the dens also want."],
             ["{@b The ship's hit points}", "Read them off the Chase tracker (⛵ Chase). After the sky chase the DM's word was 'badly damaged'.", "Only if the bell catches her moored (clause 3) or the hunt finds her."],
             ["{@b Zariel's fortress}", "Roll 1d4 now: the days it stays crippled.", "When it can fly it hunts the ship. That is the clock for Session 15."],
@@ -446,11 +446,11 @@
           { t: "h", text: "The Clocks" },
           { t: "table", caption: "Running clocks (set the numbers before play)", head: ["Clock", "State", "What it does"], rows: [
             ["{@b The bell}", "Default: dawn, about 10 hours after arrival. Mahadi sells delay by the hour.", "When it rings the Emporium folds and the truce with it. See {@scene the-bell|The Bell}."],
-            ["{@b Arkhan's hunt}", "Arkhan, Krull on Obatala, Slarkas in the clouds. Vermilius on the ice road.", "No roll while the party is inside the wards. Hunt roll (survivors) every 8 hours the ship sits anywhere else."],
+            ["{@b Arkhan's hunt}", "Arkhan on Vermilius, Krull on Obatala, Slarkas overhead: all waiting just outside the wards.", "No roll while the party is inside the wards. Hunt roll (survivors) every 8 hours the ship sits anywhere else."],
             ["{@b Zariel}", "Fortress crippled 1d4 days (roll now). Three narzugons at the jetty. Writ of Hunt posted: 100 SC the ship, 20 a head, 50 the druid alive.", "The riders act when the wards fall. The bounty makes the floor's hunters friendly in a way that is not."],
             ["{@b The heads}", "Spoil about now without gentle repose, salt (Burney, 1 SC each) or a cold ship.", "Spoiled heads are still proof; they are no longer a sale."],
             ["{@b Dumal's Ascension}", "DM's number (the Compass estimates 4 of 6). Going to the Mirror tonight is 'acting against him' and stops the session tick.", "At 6 the Ravager is available to him. At less, only the Slayer."],
-            ["{@b Or'Henn's Pull}", "As recorded after Session 13.", "Vermilius on the road, the hag's card, Arkhan at the ward's edge: three saves tonight if the party walks into all of them."]
+            ["{@b Or'Henn's Pull}", "As recorded after Session 13.", "Vermilius across the ward line, the hag's card, Arkhan at the ward's edge: three saves tonight if the party walks into all of them."]
           ] },
           { t: "h", text: "What They Carry" },
           { t: "list", items: [
@@ -643,7 +643,7 @@
             ["2. The Heads", "{@b Sell them to Arkhan on purpose,} at the table, under the truce, for something worth more than two heads: a day's head start (he swears it on Tiamat: he keeps oaths), or the name of the dragon in the Orb, or Obatala's leash. He will pay. He wants nobody else to have them.", "A parley with Arkhan. Run his lines from Session 13's Talking to Arkhan panel."],
             ["3. The Bell", "{@b Buy hours.} Mahadi sells delay: 2 SC per hour, up to six. The summons stands; it is only later.", "2 SC per hour."],
             ["3. The Bell", "{@b Counter-summon.} The Emporium goes where a bigger power calls it. A word from Mephistopheles (the Mirror), Bel, or a Writ in Zariel's name (the riders carry one) outranks Tiamat's champion. Rigorath will sell a summons for the usual price; the riders will not help; Bel is far.", "A Mirror answer, or ingenuity."],
-            ["3. The Bell", "{@b Leave before it.} The ship under way is not hunted (the exit R rule). Fly to the Mirror in the dark: 3 hours over the ice, above Vermilius's road.", "No cost. The night is shorter."]
+            ["3. The Bell", "{@b Leave before it.} The ship under way is not hunted (the exit R rule). Fly to the Mirror in the dark: 3 hours over the ice. The dragons see the ship go and follow at a distance.", "No cost. The night is shorter."]
           ] },
           { t: "h", text: "If They Do Not" },
           { t: "table", caption: "Consequences at the bell", head: ["Clause left standing", "What Arkhan gets"], rows: [
@@ -674,10 +674,10 @@
           { t: "p", text: "When it rings depends on the puzzle: dawn by default, later if they bought hours, or never for them if they left first. The moment the wards fold, everything outside the ship is open ground." },
           { t: "h", text: "Who Is Outside" },
           { t: "list", items: [
-            "{@c arkhan-the-cruel|Arkhan} with {@c krull|Krull} on {@c obatala|Obatala}, and {@c skarrix|Slarkas}, in the clouds over the Styx. They come down only on a moored ship or a party on open ground.",
+            "{@c arkhan-the-cruel|Arkhan} on {@c mirelle|Vermilius}, {@c krull|Krull} on {@c obatala|Obatala} (Krull's place is the DM's call), and {@c skarrix|Slarkas} overhead: all three dragons waiting just outside the wards, in sight of the Emporium. They come down on a moored ship or a party on open ground.",
             "Three {@c narzugon|narzugons} at the jetty. They ride for the gangplank.",
             "Bounty hunters from the floor: a warlord's captain and two cambions. They follow the riders and loot what the riders kill.",
-            "{@c mirelle|Vermilius} on the ice road to the Mirror, in the fog, a voice. She does not fight on the road."
+            "The ice road to the Mirror is empty: Vermilius is with Arkhan. Her Honeyed Voice comes across the ward line instead (a Pull save for Or'Henn before they leave)."
           ] },
           { t: "h", text: "The Hunt (Arkhan's survivors)" },
           { t: "table", caption: "Hunt roll: once per 8 hours the ship sits anywhere outside the wards", head: ["Roll d20 + modifiers", "Result"], rows: [
@@ -692,11 +692,11 @@
           ] },
           { t: "h", text: "Three Ways to the Mirror" },
           { t: "table", caption: "The ice road", head: ["Way", "Time", "What they meet"], rows: [
-            ["{@b Fly}, the Lady Vengeance over the ice", "3 hours", "Nothing: Vermilius is below the fog. Land on the shelf's edge: the escort watches. The ship on the shelf is in Arkhan's sight when he lands."],
-            ["{@b Walk}, the ship hidden on the Styx", "8 hours across glare ice", "Vermilius on the road (Honeyed Voice, a Pull save), then the shelf. The ship is safe. The party arrives tired: one long rest short of the fight. Arkhan likes this."],
+            ["{@b Fly}, the Lady Vengeance over the ice", "3 hours", "The three dragons see it go. A ship under way is not attacked, but they follow at a distance and are over the shelf when it lands: the ship on the shelf is in Arkhan's sight."],
+            ["{@b Walk}, the ship hidden on the Styx", "8 hours across glare ice", "Open ground under three dragons: this is what Arkhan has waited for. He follows and strikes when they are tired or split (run Arkhan's Moment on the road, Frozen River map). The party that reaches the shelf arrives one long rest short of the fight."],
             ["{@b Skip the Mirror}", "Straight to the Scab road, Session 15", "Dumal's clock keeps ticking (+1 at the end of the session). The siege comes to the ship, wherever it is, with the Ravager available. Maelys follows the party; Glasya's bid comes on the road."]
           ] },
-          { t: "map", id: "frozen-river-15x30", title: "The ice road, if they walk (Vermilius in the fog)", note: "Stand-in. The party walks the wide frozen channel on the right, between 20-foot ice walls. Vermilius is a voice on the narrow ledge on the left, never closer than 60 feet. The +10 ft. and +5 ft. blocks are cover if anyone answers her with a spell." },
+          { t: "map", id: "frozen-river-15x30", title: "The ice road, if they walk (Arkhan's dragons above)", note: "Stand-in. The party walks the wide frozen channel on the right, between 20-foot ice walls. If Arkhan strikes here: Slarkas dives down the channel, Obatala lands at one end to block it, Vermilius (Arkhan riding) lands on the narrow ledge on the left near Or'Henn. The +10 ft. and +5 ft. blocks are cover." },
           { t: "p", text: "{@b If the party leaves before the bell,} the riders follow the Styx and are half a day behind at the Mirror; Arkhan follows carefully, out of sight, as he has all night. {@b If they leave at the bell,} run the gangplank: narzugons at the plank, Slarkas over the deck, the ship's cannons, and Overdrive if they have a coin left. Obatala lands on the jetty only if Or'Henn is on it." },
           { t: "choices", prompt: "Next", items: [
             { label: "The Mirror", goto: "the-glass-that-sings" },
@@ -852,7 +852,7 @@
             { skill: "Arcana", dc: 16, who: "anyone", text: "Break the glass and three things end at once: the answers, the Champion's healing, and the Pledge that will not let him die." }
           ] },
           { t: "map", id: "ice-dome-50x50", title: "The shelf (encounters A, B and C)", note: "Codes as in the Mirror scene. Dumal walks out at M1. The escort holds the two flights of steps of M2. Maelys comes down on the north rim of M3; the erinyes stays in the air. The party starts on the south of M3 with the ship behind it." },
-          { t: "map", id: "snowy-avernus-30x30", title: "Off the shelf (encounter D, Arkhan's moment)", note: "Stand-in for the open ice between the shelf and the ship. Arkhan and Krull land in the middle. Krull's blade barrier runs from the 20-foot hole to the lava pit (5d10 fire) and cuts the way back. Obatala lands by the icy water. Slarkas stays in the air." },
+          { t: "map", id: "snowy-avernus-30x30", title: "Off the shelf (encounter D, Arkhan's moment)", note: "Stand-in for the open ice between the shelf and the ship. Arkhan (on Vermilius) and Krull land in the middle. Krull's blade barrier runs from the 20-foot hole to the lava pit (5d10 fire) and cuts the way back. Obatala lands by the icy water. Vermilius stays near Or'Henn. Slarkas stays in the air." },
           { t: "h", text: "Encounters" },
           { t: "encounter", id: "dumal-champion", title: "A. Dumal, Champion of the Mirror (three forms)", combatants: [
             { c: "dumal", n: 1 }, { c: "maelys", n: 1 }, { c: "erinyes-of-glasya", n: 1 }
@@ -864,8 +864,8 @@
             { c: "ice-devil-agent", n: 4 }, { c: "bone-devil-lieutenant", n: 1 }
           ], notes: "Only if the party strikes the Mirror, Rigorath or the escort. Deadly on its own (4 x CR 14 + CR 9). They defend the glass and call Rigorath back through it. If the party is quiet, they never act." },
           { t: "encounter", id: "arkhans-moment", title: "D. Arkhan's Moment", combatants: [
-            { c: "arkhan-the-cruel", n: 1 }, { c: "krull", n: 1 }, { c: "obatala", n: 1 }, { c: "skarrix", n: 1 }
-          ], notes: "Only when the party is below half strength or leaves the shelf. He lands behind them, between them and the ship. Krull: blade barrier across the way back. Slarkas stays in the air. Obatala on the ground. Vermilius holds the road and joins only if Or'Henn runs. The escort keeps Arkhan 60 ft. from the glass. If it turns: he teleports home with Krull." },
+            { c: "arkhan-the-cruel", n: 1 }, { c: "krull", n: 1 }, { c: "obatala", n: 1 }, { c: "skarrix", n: 1 }, { c: "mirelle", n: 1 }
+          ], notes: "Only when the party is below half strength or leaves the shelf (or on open ground anywhere after the wards). He lands behind them, between them and the ship, on Vermilius. Krull: blade barrier across the way back (drop Krull if he is not with Arkhan tonight). Slarkas stays in the air. Obatala on the ground. Vermilius lands near Or'Henn and stays there: she is the dragon he might ask. Three dragons is a lot: if the party is already hurt, Arkhan opens by talking, not attacking. The escort keeps Arkhan 60 ft. from the glass. If it turns: he teleports home with Krull." },
           { t: "h", text: "The Slayer, at the Table" },
           { t: "steps", items: [
             "When Dumal hits 0, stop. Read the Slayer's description. Say: 'This is what he bought.'",
