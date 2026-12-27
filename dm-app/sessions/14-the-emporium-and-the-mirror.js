@@ -409,7 +409,50 @@
           "Before any fight she talks, a voice on the wind out of the howling. Honeyed Voice: 'He is tired, your druid. I could carry him. Just ask.' Pull save for Or'Henn, DC 10 + Pull. She is the dragon Arkhan wants Or'Henn to ask: she carries his handprint, the vessel mark.",
           "In a fight she lands near Or'Henn and stays there, close enough to hear him if he asks. She does not try to kill him."
         ]
-      })
+      }),
+      "torogar-steelfist": {
+        name: "Torogar Steelfist",
+        kind: "torogar-steelfist",
+        role: "Arkhan's minotaur bodyguard and muscle. Owns the Devil's Ride parked by the tent.",
+        source: { page: "bestiary", name: "Torogar Steelfist", src: "BGDIA" },
+        homebrew: "Scaled for a L12 party of 3 + allies + the Lady Vengeance's force cannons: HP 168 to 250, AC 17 to 19, a third scimitar attack, Legendary Resistance 1/day.",
+        description: "A huge, savage minotaur in scorched leather, horns capped with iron. Flames crawl over his gauntlets when he clenches his fists. He smells like a forge and a slaughterhouse. He watches the party's hands, never their faces.",
+        roleplay: [
+          "Personality: Torogar Steelfist lives to fight and to guard Arkhan. Nothing else matters to him, except his Devil's Ride.",
+          "Voice: grunts, short words, Abyssal curses.",
+          "Wants: a reason to start.",
+          "Sample line: \"Talk is done when he says talk is done.\""
+        ],
+        npc: false,
+        sizeType: "Large monstrosity, lawful evil",
+        ac: 19, acNote: "natural armor",
+        hp: 250, hpFormula: "20d10 + 140",
+        speed: "40 ft.",
+        abilities: { str: 25, dex: 17, con: 24, int: 8, wis: 9, cha: 16 },
+        saves: "Str +12, Con +12", skills: "Athletics +12, Intimidation +8",
+        vulnerable: "", resist: "", immune: "", condImmune: "",
+        senses: "darkvision 60 ft., passive Perception 9",
+        languages: "Common, Abyssal",
+        cr: "15", xp: 13000, pb: 5,
+        traits: [
+          { name: "Special Equipment", text: "Gauntlets of flaming fury, belt of fire giant strength (STR 21 without it). Carries a soul coin." },
+          { name: "Goring Rush", text: "Immediately after a Dash, can make one horn attack." },
+          { name: "Rage", text: "Bonus action, 1 minute: advantage on Str checks/saves, +3 melee damage, resistance to bludgeoning/piercing/slashing. Recharges on a short or long rest." },
+          { name: "Legendary Resistance (1/Day)", text: "If Torogar fails a saving throw, he can choose to succeed instead." }
+        ],
+        actions: [
+          { name: "Multiattack", text: "Three scimitars, one horns." },
+          { name: "Scimitar", text: "Melee Weapon Attack: +12 to hit, reach 5 ft. Hit: 10 (1d6 + 7) slashing plus 3 (1d6) fire." },
+          { name: "Horns", text: "Melee Weapon Attack: +12 to hit, reach 5 ft. Hit: 16 (2d8 + 7) piercing." }
+        ],
+        bonus: [], reactions: [],
+        tactics: [
+          "Rages the instant the showdown opens.",
+          "Parks himself between {@c arkhan-the-cruel|Arkhan} and the nearest melee character. The wall; does not chase.",
+          "If Arkhan commands it, grapples Moonkite's rider instead of goring her. Arkhan wants Moonkite alive.",
+          "Session 14 (optional, DM's call): back from the road, he guards Arkhan in the hideout. He grabs the slowest character who tries to run; that character must use a turn to break free."
+        ]
+      }
     },
 
     // =====================================================================
@@ -690,16 +733,40 @@
             "{@b Vermilius on the wind} (once, on the way): 'He is tired, your druid. I could carry him. Just ask.' Pull save for Or'Henn, DC 10 + Pull. Nobody sees her.",
             "{@b At the Mirror,} Arkhan waits. When the party leaves the shelf, or drops below half strength, he comes: {@scene blood-on-the-ice|Blood on the Ice, encounter D}."
           ] },
-          { t: "h", text: "Path 2: Fight Arkhan" },
-          { t: "p", text: "They go out into the dark winds, anywhere but the Mirror. The moment they are past its reach, the howling stops and the crew comes out of the dark. {@b Perception DC 18} (or passive) a minute before: someone notices the howling has stopped. Whoever notices is not surprised; everyone else is." },
-          { t: "read", text: "The howling stops. For a breath there is no wind at all. Then the dark comes apart: a black shape drops out of it, a white one behind with a squat rider on its back, and a green one gliding low and close, with a tall dragonborn on her back who raises a rotting hand in greeting." },
-          { t: "encounter", id: "arkhans-ambush", title: "Arkhan's Ambush", combatants: [
-            { c: "arkhan-the-cruel", n: 1 }, { c: "mirelle", n: 1 }, { c: "krull", n: 1 }, { c: "obatala", n: 1 }, { c: "skarrix", n: 1 }
-          ], notes: "Round 1: Slarkas dives first (acid breath on the biggest group, then Lance Dive on whoever is in the open, then back up; he does not land). Krull, from Obatala: blade barrier across the party's way back, then spirit guardians. Obatala lands to cut them off from the ship. Vermilius lands near Or'Henn and stays there; Arkhan fights from her back or steps off for Drenwal. Arkhan wants Or'Henn alive and asking, and Drenwal. Vermilius speaks before she strikes: 'He is tired, your druid. I could carry him. Just ask.' If Or'Henn asks any dragon for help out loud: Arkhan's Gambit. If it turns: Arkhan teleports home with Krull and whoever is standing; he has already lost two dragons to this party. Five big enemies is deadly for three level-14 PCs plus Veska, Lucan and Moonkite: let the dragons retreat when bloodied." },
-          { t: "map", id: "snowy-avernus-30x30", title: "Arkhan's Ambush on the ice", note: "Stand-in for open ice past the Mirror's reach. Party in the middle, the ship behind them. Krull's blade barrier runs from the 20-foot hole to the lava pit (5d10 fire) and cuts the way back. Obatala lands by the icy water. Vermilius lands next to Or'Henn. Slarkas stays in the air." },
+          { t: "h", text: "Path 2: Hunt Arkhan (the informant's tip)" },
+          { t: "p", text: "The {@b bone devil informant} told the party where the howling comes from: Arkhan and his dragons are {@b hiding out about a mile away}, past the Mirror's reach. The party is going to find them. This is the party's ambush, if they do it well." },
+          { t: "h", text: "The Hideout" },
           { t: "list", items: [
-            "{@b If they fight from the ship, in the air:} Slarkas dives on the deck, Obatala comes alongside and Krull's blade barrier goes across the deck, Vermilius flies level with the rail and Arkhan steps aboard. Track the ship on the {@b ⛵ Chase} tracker; the cannons and Overdrive are the party's answer.",
-            "{@b XP} (DM's call): see the table in {@scene blood-on-the-ice|Blood on the Ice} (Arkhan's moment)."
+            "{@b Where:} a hollow between two ridges of black ice, a mile out, where the dark winds come from. The wind circles in it and never leaves, which is the howling.",
+            "{@c arkhan-the-cruel|Arkhan} sits on a block of ice, the Hand of Vecna resting on his knee, talking quietly to {@c mirelle|Vermilius}, who lies curled round him.",
+            "{@c krull|Krull} kneels at a small fire of green flame, praying to Tiamat. {@c obatala|Obatala} lies half-buried in the snow beside him, asleep, or seeming to be.",
+            "{@c skarrix|Slarkas} is the watch: he circles high over the hollow in the dark winds, round and round.",
+            "{@b Optional:} {@c torogar-steelfist|Torogar Steelfist}, Arkhan's minotaur bodyguard, arrived from the road tonight. Leave him out unless you want the fight harder."
+          ] },
+          { t: "h", text: "Getting Close" },
+          { t: "table", caption: "A mile in the dark winds", head: ["Way", "What happens"], rows: [
+            ["{@b On foot}, about 20 minutes", "Group Stealth against {@b Slarkas's passive Perception (21)}. The howling covers sound: advantage on the checks. Pass without trace (+10) all but guarantees it. Moonkite's glow must be hidden. {@b Success:} the party reaches the ridge unseen and gets a surprise round. {@b Failure:} Slarkas sees them 300 ft. out and screams; no surprise, and the dragons are up."],
+            ["{@b On the ship}", "No way to hide her. Slarkas sees her as she leaves the Mirror's reach. No surprise. The crew meets her in the air: run the ship rules below."],
+            ["{@b A distraction}", "Something that draws Slarkas off (a decoy, an illusion, the Abyssal chickens, a flare away from the hollow): one round of him looking the wrong way, and advantage on the stealth check."]
+          ] },
+          { t: "list", items: [
+            "{@b Perception DC 15} on the ridge: Obatala's eyes are open. He is awake. (If nobody notices, he is surprised anyway if the party is.)",
+            "{@b Insight DC 18} if anyone thinks about the informant: he sells to everyone. A party that did not pay him for silence may find Arkhan expecting them: no surprise, and Arkhan speaks first ('You took your time.')."
+          ] },
+          { t: "read", text: "Below the ridge the wind turns in a slow circle, and the howling is just the sound it makes. In the hollow, a green dragon lies curled around a tall dragonborn in black plate. A squat priest kneels at a green fire. Something white and very large sleeps in the snow beside him. High above, a black shape turns, and turns, and turns." },
+          { t: "h", text: "Arkhan, Hunted" },
+          { t: "list", items: [
+            "{@b He is pleased.} Being hunted by this party is a compliment. If he gets a word in before the first blow, he talks: 'Two of mine, and now you come for the rest. Good. The druid first, then.'",
+            "{@b He still wants Or'Henn to ask.} Vermilius stays near Or'Henn and speaks before she strikes: 'He is tired, your druid. I could carry him. Just ask.' If Or'Henn asks any dragon for help out loud: {@scene arkhans-gambit|Arkhan's Gambit}.",
+            "{@b If it turns:} Arkhan teleports home with Krull and whoever is standing. He has already lost two dragons to this party; he will not lose the rest here."
+          ] },
+          { t: "encounter", id: "arkhans-ambush", title: "Arkhan's Hideout", combatants: [
+            { c: "arkhan-the-cruel", n: 1 }, { c: "mirelle", n: 1 }, { c: "krull", n: 1 }, { c: "obatala", n: 1 }, { c: "skarrix", n: 1 }
+          ], notes: "Add Torogar only if he is here tonight (+ torogar-steelfist). With surprise, the party's first round is free: Obatala and Krull are on the ground, Arkhan sitting. Round 1 for the crew: Slarkas dives (acid breath on the biggest group, then Lance Dive, then back up; he does not land). Krull: blade barrier across the party's way back, then spirit guardians. Obatala rises and breathes. Vermilius goes to Or'Henn and stays there; Arkhan fights from her back or steps off for Drenwal. Five big enemies is deadly for three level-14 PCs plus Veska, Lucan and Moonkite: let the dragons pull back when bloodied." },
+          { t: "map", id: "snowy-avernus-30x30", title: "Arkhan's hideout, a mile out", note: "Stand-in for the hollow. Arkhan and Vermilius in the middle; Krull's green fire and Obatala by the icy water; Slarkas in the air. The party comes over the edge of the map nearest the Emporium. Krull's blade barrier runs from the 20-foot hole to the lava pit (5d10 fire) and cuts the way back." },
+          { t: "list", items: [
+            "{@b If they come on the ship:} Slarkas dives on the deck, Obatala comes alongside and Krull's blade barrier goes across the deck, Vermilius flies level with the rail and Arkhan steps aboard. Track the ship on the {@b ⛵ Chase} tracker. New hull: AC 19, threshold 20, and Shock the Rails for anything that lands on her.",
+            "{@b XP} (DM's call): everyone from their stat blocks; Arkhan at half if he is driven off rather than killed. Torogar is 13,000."
           ] },
           { t: "choices", prompt: "Next", items: [
             { label: "They reach the Mirror", goto: "the-glass-that-sings" },
