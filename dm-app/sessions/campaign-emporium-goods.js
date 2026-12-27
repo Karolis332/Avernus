@@ -242,9 +242,63 @@
     )
   };
 
+  // Restock (2026-12-27, Session 14): a "Fresh off the caravan" shelf at every stall, unpacked after the
+  // party's first round of shopping. Same rules and price scale as above.
+  var FRESH = {
+    rapture: shelf("Fresh off the caravan", [
+      { name: "Scroll of {@spell mass cure wounds}", rarity: "rare", sc: 3, c: true, qty: "2", note: "Cleric or druid. Up to six creatures in a 30-ft. sphere regain 3d8 + the caster's modifier. Pressed in red wax with Mahadi's own thumb." },
+      { name: "Scroll of {@spell guardian of faith}", rarity: "rare", sc: 3, c: true, qty: "2", note: "Cleric. A Large spectral guardian stands for 8 hours at a hatch or on the deck: each hostile creature that first comes within 10 ft. of it on a turn takes 20 radiant (Dexterity save for half). It goes after 60 damage dealt." },
+      { name: "Scroll of {@spell wall of fire}", rarity: "rare", sc: 3, c: true, note: "Druid. A wall of fire up to 60 ft. long for a minute (concentration): 5d8 fire to whatever passes through or ends its turn by it. Little use against devils; a great deal against a white dragon." },
+      { name: "{@item Ring of the ram|DMG}", rarity: "rare", sc: 9, note: "3 charges: a spectral ram's head, 60 ft., 2d10 force per charge spent, and a creature it hits is pushed 5 ft. per charge. Attunement. Off the rail, off the deck." },
+      { name: "{@item Robe of eyes|DMG}", rarity: "rare", sc: 9, note: "Eyes all over it: advantage on sight-based Perception, darkvision 120 ft., and the wearer sees invisible and ethereal things within 120 ft. Attunement. It blinks." }
+    ]),
+    forge: shelf("Fresh off the caravan", [
+      { name: "{@item Adamantine armor|DMG} (chain mail)", rarity: "uncommon", sc: 4, note: "Any critical hit against the wearer becomes a normal hit. Forged from the offcuts of the ship's own keel bars, so it matches." },
+      { name: "{@item Armor of resistance|DMG} (acid, half plate)", rarity: "rare", sc: 10, note: "Half plate, and resistance to acid. Attunement. The plates are etched where something already tried." },
+      { name: "{@item Ammunition, +3|DMG} (arrows), a sheaf of 5", rarity: "very rare", sc: 4, c: true, qty: "1", note: "+3 to hit and damage. Each arrow is used up when it hits. Fletched with black dragon feathers that nobody can explain." },
+      { name: "{@item Weapon, +2|DMG} (warhammer)", rarity: "rare", sc: 9, note: "+2 to hit and damage. The head is a fist of infernal iron; Rassh calls it 'the argument'." },
+      { name: "Adamantine rivets, a keg", rarity: "mundane", sc: 0.5, c: true, qty: "4", note: "For the new keel. An hour with a hammer, no check: the ship regains 30 hit points. They fit nothing else." }
+    ]),
+    barber: shelf("Fresh off the caravan", [
+      { name: "Spellwrought tattoo: {@spell protection from poison}", rarity: "uncommon", sc: 1, c: true, qty: "3", note: "Anyone, once: ends one poison on the wearer, then an hour of advantage on saves against being poisoned and resistance to poison damage. She draws it as a snake eating its tail." },
+      { name: "Spellwrought tattoo: {@spell aid}", rarity: "uncommon", sc: 1, c: true, qty: "2", note: "Anyone, once: the wearer and two friends gain 5 hit points and 5 to their hit point maximum for 8 hours. Three small suns on the wrist." },
+      { name: "{@item Potion of resistance|DMG} (cold)", rarity: "uncommon", sc: 0.75, c: true, qty: "3", note: "Resistance to cold for an hour. For the white breath." },
+      { name: "{@item Potion of resistance|DMG} (acid)", rarity: "uncommon", sc: 0.75, c: true, qty: "2", note: "Resistance to acid for an hour. For the black breath." },
+      { name: "{@item Potion of resistance|DMG} (poison)", rarity: "uncommon", sc: 0.75, c: true, qty: "2", note: "Resistance to poison for an hour. For the green breath." }
+    ]),
+    bank: shelf("Fresh off the caravan", [
+      { name: "{@item Ring of resistance|DMG} (cold, a pearl)", rarity: "rare", sc: 9, note: "Resistance to cold. Attunement. Tag: a frost-trader, 'mislaid'." },
+      { name: "{@item Wand of fear|DMG}", rarity: "rare", sc: 9, note: "7 charges: one word sends a creature fleeing ({@spell command}), or a 60-ft. cone of fear (Wisdom save or frightened for a minute). Attunement. Dragons tend to make their saves; riders do not." },
+      { name: "{@item Bag of beans|DMG}", rarity: "rare", sc: 8, note: "A cloth bag with 3d4 beans in it. Planted and watered, each does something different, and nobody can say what. The banker says one of his became a tree that sang." },
+      { name: "{@item Ring of resistance|DMG} (poison, an amethyst)", rarity: "rare", sc: 9, note: "Resistance to poison. Attunement. Tag: a taster, 'retired'." },
+      { name: "{@item Wand of web|DMG}", rarity: "uncommon", sc: 3, note: "7 charges: {@spell web} (DC 15). Strung between the masts it catches what lands; it burns. Attunement by a spellcaster." }
+    ]),
+    ichor: shelf("Fresh off the caravan", [
+      { name: "Frost-ward draught", rarity: "uncommon", sc: 0.75, c: true, qty: "3", note: "An hour: cold damage to the drinker is reduced by 10, and ice and snow are not difficult terrain. It steams in the cold." },
+      { name: "Wyrm's-milk", rarity: "rare", sc: 2, c: true, qty: "2", note: "An hour: the drinker cannot be frightened by a dragon, and has advantage on saving throws against a dragon's breath. It is drawn from something that was not asked." },
+      { name: "Bottled thunderhead", rarity: "uncommon", sc: 1, c: true, qty: "2", note: "Smashed or thrown 60 ft.: a 15-ft. sphere of thunder, 3d8 (Constitution save for half). A flier inside that fails also drops 20 ft." },
+      { name: "Ashwine", rarity: "uncommon", sc: 0.5, c: true, qty: "4", note: "One cup ends one level of exhaustion; a second does nothing until the drinker finishes a long rest. It tastes like a bonfire." },
+      { name: "{@item Potion of diminution|DMG}", rarity: "rare", sc: 2, c: true, qty: "1", note: "Tiny for 1d4 hours: under a door, into a pocket, out of a cage." }
+    ]),
+    larva: shelf("Fresh off the caravan", [
+      { name: "Spiked boarding chains, a set", rarity: "mundane", sc: 0.5, qty: "2", note: "Hung over the side in an hour. Anything climbing the hull takes 2d6 piercing and climbs at half speed. The crew learn to step over them." },
+      { name: "Dragon-hide gun shields, a pair", rarity: "mundane", sc: 1, note: "Hung in front of the port and starboard cannons: their gunners have three-quarters cover instead of half." },
+      { name: "Merregon squad, five for a tenday", rarity: "mundane", sc: 3, c: true, qty: "1 squad", note: "Legion deserters in iron masks. They hold the deck, never talk, cannot be frightened, and do not run from dragons. Paid in advance." },
+      { name: "{@item Bag of tricks|DMG} (rust)", rarity: "uncommon", sc: 3, note: "Three times a dawn, a small animal out of the bag that fights for the one who drew it. Z'neth says the bag bites back if asked rudely." },
+      { name: "Spare harpoon heads, a crate of 3", rarity: "mundane", sc: 0.5, c: true, qty: "2", note: "For the Aether Harpoon: when a tethered creature tears free, the head stays in it and the next harpoon shot at it has advantage." }
+    ]),
+    informant: shelf("Fresh off the caravan", [
+      { name: "Where the howling moved, a sketch", rarity: "common", sc: 1, note: "Three wing-paths circling the Emporium all night, drawn in charcoal by someone who kept count: where they cross, and the one stretch of ice none of them flew over." },
+      { name: "A hunter's plate of an old black dragon", rarity: "uncommon", sc: 2, note: "Breath, reach, how it fights from the air and where it dives from. A margin note: 'favours its left side. Old wound.'" },
+      { name: "A hunter's plate of a green dragon", rarity: "uncommon", sc: 2, note: "Breath, reach, the voice, and which words it uses first. A margin note: 'It talks before it bites. Do not answer.'" },
+      { name: "Fog charts round the Mirror's shelf", rarity: "common", sc: 1, note: "Where the fog sits by the hour, and where the shelf can be reached unseen from the air." },
+      { name: "A name for the white dragon's rider", rarity: "uncommon", sc: 2, note: "The squat priest on the white dragon: what he prays to, what he is afraid of, and what he was paid. Written small, on the back of a bar bill." }
+    ])
+  };
+
   var MARKET = Object.assign({}, base, {
     spots: base.spots.map(function (s) {
-      return MORE[s.id] ? Object.assign({}, s, { stock: s.stock.concat(MORE[s.id]) }) : s;
+      return (MORE[s.id] || FRESH[s.id]) ? Object.assign({}, s, { stock: s.stock.concat(MORE[s.id] || [], FRESH[s.id] || []) }) : s;
     })
   });
 

@@ -29,7 +29,7 @@
       { id: "jeremy", name: "Jeremy", note: "On the Lady Vengeance. Tuned Vanes fitted; cannons +2d10 fire." },
       { id: "colico-jack", name: "Colico Jack", note: "Hunter ranger 9, on the ship." },
       { id: "lulu", name: "Lulu", note: "Default: taken by Zariel's riders at the end of Session 12, held in the Basalt Citadel. If the DM ruled she is aboard: she objects to every soul coin spent, and the hag wants her memories." },
-      { id: "lady-vengeance", name: "The Lady Vengeance", note: "Fly 60 ft. (120 with Overdrive). Hit points as recorded after the sky chase." }
+      { id: "lady-vengeance", name: "The Lady Vengeance", note: "Fly 60 ft. (120 with Overdrive). Hull upgrades fitted at the Emporium: AC 19, 400 HP max, damage threshold 20, crits become normal hits, Shock the Rails 3/fight. Hit points as recorded after the sky chase, plus any repairs." }
     ],
 
     creatures: {

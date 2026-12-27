@@ -56,12 +56,12 @@ Object.assign(window.CAMPAIGN.creatures, {
     video: "art/generated/lady-vengeance.mp4",
     role: "The party's warship. Colico Jack flies her; Jeremy keeps her alive",
     source: { page: "bestiary", name: "Lady Vengeance", src: "HB" },
-    homebrew: "Shown repaired: the adamantine control rods are in, so she has full speed, both force cannons and the Soul Coin Overdrive. If she is ever crippled again (rods torn out, Core wrecked), she drops to half speed, one cannon and no Overdrive until new rods go in. This is the base ship. Add upgrades from the Ship Upgrades page as the party builds them.",
+    homebrew: "Shown repaired: the adamantine control rods are in, so she has full speed, both force cannons and the Soul Coin Overdrive. If she is ever crippled again (rods torn out, Core wrecked), she drops to half speed, one cannon and no Overdrive until new rods go in. Hull & Defence track complete (Session 14, the Wandering Emporium): Riveted Plating, Hellfire Rails and the Adamantine Keel are fitted and included below. Other upgrades from the Ship Upgrades page are added as the party builds them.",
     npc: false,
     description: "The Lady Vengeance hangs in the red sky like a black blade: a long galley of riveted infernal plating, gun-ports glowing along both flanks, the Aether Harpoon jutting from her bow. Under the deck the Planar Core thrums. You feel it in your teeth before you hear it.",
     sizeType: "Gargantuan vehicle (Gondian-Portyr hellship, galley class)",
-    ac: 17, acNote: "reinforced infernal plating",
-    hp: 350, hpFormula: "damage threshold 15, mishap threshold 30",
+    ac: 19, acNote: "riveted infernal plating on an adamantine keel",
+    hp: 400, hpFormula: "damage threshold 20, mishap threshold 40",
     speed: "fly 40 ft. (hover), 60 ft. on the Styx",
     abilities: { str: 22, dex: 8, con: 20 },
     saves: "", skills: "",
@@ -71,9 +71,11 @@ Object.assign(window.CAMPAIGN.creatures, {
     traits: [
       { name: "Stations", art: "art/generated/lady-vengeance-gunners-view.webp", video: "art/generated/lady-vengeance-gunners-view.mp4", text: "Five stations. {@b Helm} (three-quarters cover): steers her. {@b Port and starboard cannons} (half cover): one gunner each. {@b Aether Harpoon} (half cover, at the bow): one harpooner. {@b Planar Core} (total cover, below deck): the engineer, usually {@c jeremy|Jeremy}. A station with nobody in it does nothing." },
       { name: "Acts on the Crew's Turns", text: "The ship has no initiative of her own. Each station acts on the turn of whoever stands at it. If no one takes the Drive action, she keeps the same course and speed as on her last turn. With no one at the helm she fails every Dexterity saving throw." },
-      { name: "Damage Threshold 15", text: "She ignores any single hit that deals 14 damage or less. A hit of 15 or more deals its full damage." },
-      { name: "Mishaps (Threshold 30)", text: "When she takes 30 or more damage from one hit while moving, or fails an ability check by 5 or more, roll {@dice 1d6}. {@b 1 Core flare:} anyone at the Core takes {@dice 3d6} fire at the start of each of their turns. {@b 2 Locked helm:} she can only fly straight. {@b 3 Core rupture:} speed drops by 20 ft. {@b 4 Gun jam:} one weapon of the DM's choice is silent. {@b 5 Smoke:} the helm is heavily obscured. {@b 6 Shed plating:} her damage threshold drops to 5. A crew member at the spot ends the mishap with an action and a DC 15 Strength or Dexterity check with tools (DC 20 for a gun jam)." },
-      { name: "Bloodied (175 Hit Points)", text: "She lists and catches fire. At the start of each round she takes {@dice 2d6} fire damage, ignoring her resistance and damage threshold, until someone puts the fire out with Damage Control." },
+      { name: "Damage Threshold 20", text: "She ignores any single hit that deals 19 damage or less. A hit of 20 or more deals its full damage." },
+      { name: "Adamantine Keel (Hull III)", text: "Any critical hit against her becomes a normal hit. Rust monsters and the Rust Queen's corrosion can't harm her hull." },
+      { name: "Hellfire Rails (Hull II)", text: "Iron rails ring the hull, wired to the Core. Crew and allies wearing one of Jeremy's copper grounding tags (he has made a dozen) are safe from them. See Shock the Rails." },
+      { name: "Mishaps (Threshold 40)", text: "When she takes 40 or more damage from one hit while moving, or fails an ability check by 5 or more, roll {@dice 1d6}. {@b 1 Core flare:} anyone at the Core takes {@dice 3d6} fire at the start of each of their turns. {@b 2 Locked helm:} she can only fly straight. {@b 3 Core rupture:} speed drops by 20 ft. {@b 4 Gun jam:} one weapon of the DM's choice is silent. {@b 5 Smoke:} the helm is heavily obscured. {@b 6 Shed plating:} her damage threshold drops to 5. A crew member at the spot ends the mishap with an action and a DC 15 Strength or Dexterity check with tools (DC 20 for a gun jam)." },
+      { name: "Bloodied (200 Hit Points)", text: "She lists and catches fire. At the start of each round she takes {@dice 2d6} fire damage, ignoring her resistance and damage threshold, until someone puts the fire out with Damage Control." },
       { name: "Sinking (0 Hit Points)", text: "She is going down into Avernus. Everyone aboard has until the end of the next round to get off, or rides her into the ash. Getting her back is a campaign quest, not a repair." },
       { name: "Repairs", text: "Out of combat, a crew member with smith's or tinker's tools spends 1 hour and 1 piece of infernal metal and makes a DC 13 check: she regains {@dice 4d10} hit points (half that on a failure; the metal is used either way). Without metal, a full day of Jeremy's work restores {@dice 2d10}. An Infernal Repair Kit gives advantage on these checks. See {@side infernal-metal|Infernal Metal}." },
       { name: "Crew and Hold", text: "She fights at full strength with five crew. She berths twelve, carries an alchemist's table and a small armory, and her hold takes 200 pieces of infernal metal." }
@@ -88,6 +90,7 @@ Object.assign(window.CAMPAIGN.creatures, {
     ],
     bonus: [
       { name: "Dash (Helm)", text: "The pilot makes the ship Dash or Disengage." },
+      { name: "Shock the Rails (Engineer, 3/Fight)", text: "Each hostile creature touching the outer hull, rails or rigging (clinging, climbing, landing or biting) makes a DC 16 Constitution saving throw, taking 22 (4d10) lightning damage on a failure or half as much on a success. A creature that fails lets go, and falls if it can't fly." },
       { name: "Soul Coin Overdrive (Engineer, 1/Fight)", text: "The engineer drops a soul coin into the Core. For 1 minute: her speed doubles, her weapons deal an extra 2d10 radiant and force damage, any enemy that starts its turn within 30 ft. of the hull takes {@dice 2d10} fire and {@dice 2d10} radiant damage, and allies aboard gain +2 AC and advantage on saves against being charmed or frightened. Roll a d20 as the coin goes in. On a 1 to 5 the Core backlashes: she takes 44 (8d10) force damage and her engines and cannons die for {@dice 1d4} rounds. The soul in the coin is destroyed forever. A player must ask for this out loud." }
     ],
     reactions: [

@@ -110,8 +110,9 @@
         <div class="row"><label><input type="checkbox" id="prot-lightning"> Protection from energy / absorb elements: lightning</label></div>
         <div class="result" id="ship-result"></div>
         <ul class="rules">
-          <li>AC 17 (19 with Haste on the Core) · resists fire and poison · <b>damage threshold 15</b>: a hit of 14 or less does nothing.</li>
-          <li>One hit of 30+: roll a mishap. Bloodied at 175: 2d6 fire each round until Damage Control (DC 13).</li>
+          <li>AC 19 (21 with Haste on the Core; Adamantine Keel: crits are normal hits) · resists fire and poison · <b>damage threshold 20</b>: a hit of 19 or less does nothing.</li>
+          <li>Hellfire Rails: Jeremy's bonus action, 3 per fight: everything clinging to the hull makes DC 16 Con or takes 4d10 lightning (half on a save) and lets go.</li>
+<li>One hit of 40+: roll a mishap. Bloodied at 200: 2d6 fire each round until Damage Control (DC 13).</li>
           <li>Stations: Helm, Port cannon, Starboard cannon, Harpoon, Core. Jeremy: Maintain Core DC 15 every turn (fail: −10 ft. or a cannon dark).</li>
         </ul>
 
@@ -207,7 +208,7 @@
 
   function fresh() {
     return { round: 1, band: "far", streak: { far: 0, close: 0 }, bonuses: {}, pilotMod: 5,
-      ship: 350, protLightning: false, timers: {}, dragons: { flash: { hp: 256, breath: true, lr: true }, vist: { hp: 225, breath: true, lr: true } }, log: [] };
+      ship: 400, protLightning: false, timers: {}, dragons: { flash: { hp: 256, breath: true, lr: true }, vist: { hp: 225, breath: true, lr: true } }, log: [] };
   }
   var S;
   try { S = JSON.parse(localStorage.getItem(KEY)) || fresh(); } catch (e) { S = fresh(); }
@@ -250,10 +251,10 @@
     $("pilot-mod").value = S.pilotMod;
     $("prot-lightning").checked = !!S.protLightning;
 
-    var pct = S.ship / 350;
-    $("ship").innerHTML = "<b>" + S.ship + " / 350 HP</b>" +
+    var pct = S.ship / 400;
+    $("ship").innerHTML = "<b>" + S.ship + " / 400 HP</b>" +
       '<div class="hpbar ' + (pct <= 0.25 ? "low" : pct <= 0.5 ? "mid" : "") + '"><div style="width:' + Math.max(0, pct * 100) + '%"></div></div>' +
-      (S.ship <= 0 ? '<span class="flag">SINKING: off the ship by the end of next round</span>' : S.ship <= 175 ? '<span class="flag warn">Bloodied: listing and burning, 2d6 fire each round until Damage Control</span>' : "");
+      (S.ship <= 0 ? '<span class="flag">SINKING: off the ship by the end of next round</span>' : S.ship <= 200 ? '<span class="flag warn">Bloodied: listing and burning, 2d6 fire each round until Damage Control</span>' : "");
 
     var tw = $("timers"); tw.innerHTML = "";
     TIMERS.forEach(function (t) {
@@ -346,10 +347,10 @@
     if (type === "fire") { n = Math.floor(n / 2); note.push("halved, resists fire"); }
     if (type === "lightning" && S.protLightning) { n = Math.floor(n / 2); note.push("halved, protected"); }
     var res;
-    if (n < 15) { res = n + " damage: below the threshold, no effect"; }
+    if (n < 20) { res = n + " damage: below the threshold, no effect"; }
     else {
       S.ship = Math.max(0, S.ship - n);
-      res = n + " damage (" + S.ship + " left)" + (n >= 30 ? ", 30+: ROLL A MISHAP" : "");
+      res = n + " damage (" + S.ship + " left)" + (n >= 40 ? ", 40+: ROLL A MISHAP" : "");
     }
     if (note.length) res += " [" + note.join(", ") + "]";
     if (!silent) $("ship-result").textContent = res;
@@ -364,7 +365,7 @@
   $("misty").onclick = function () { setBand(bandIdx() + 1, "Misty step: the ship blinks 60 ft."); save(); render(); };
   $("mishap").onclick = function () { rollMishap(); save(); render(); };
   $("ship-hit").onclick = function () { var n = Number($("ship-dmg").value) || 0; if (n) hitShip(n, $("ship-type").value); $("ship-dmg").value = ""; save(); render(); };
-  $("ship-heal").onclick = function () { var n = Number($("ship-dmg").value) || 0; if (!n) return; S.ship = Math.min(350, S.ship + n); log("Ship repaired " + n + " (" + S.ship + ")"); $("ship-dmg").value = ""; save(); render(); };
+  $("ship-heal").onclick = function () { var n = Number($("ship-dmg").value) || 0; if (!n) return; S.ship = Math.min(400, S.ship + n); log("Ship repaired " + n + " (" + S.ship + ")"); $("ship-dmg").value = ""; save(); render(); };
   $("prot-lightning").onchange = function () { S.protLightning = this.checked; save(); };
   $("pilot-mod").onchange = function () { S.pilotMod = Number(this.value) || 0; save(); };
   $("blink-roll").onclick = function () {
@@ -376,7 +377,7 @@
   $("round-next").onclick = function () {
     S.round++;
     TIMERS.forEach(function (t) { if (S.timers[t.id]) { S.timers[t.id]--; if (S.timers[t.id] <= 0) { S.timers[t.id] = 1; endTimer(t); } } });
-    if (S.ship > 0 && S.ship <= 175) log("Bloodied ship burns: roll 2d6 fire (ignores resistance and threshold) unless the fire is out");
+    if (S.ship > 0 && S.ship <= 200) log("Bloodied ship burns: roll 2d6 fire (ignores resistance and threshold) unless the fire is out");
     log("Round " + S.round + " begins");
     $("helm-result").textContent = ""; $("mishap-result").textContent = ""; $("blink-result").textContent = "";
     save(); render();
@@ -448,7 +449,7 @@
     ["Aid", 2, "D", "crew", "+15 max HP to three crew. Not the ship."],
     ["Animal Messenger", 2, "O", "none", "No use mid-chase."],
     ["Augury", 2, "D O", "none", "Ask whether the storm-dive is wise. No mechanical effect."],
-    ["Barkskin", 2, "O", "none", "AC 16 floor: the ship is already AC 17."],
+    ["Barkskin", 2, "O", "none", "AC 16 floor: the ship is already AC 19."],
     ["Beast Sense", 2, "O", "none", "No use."],
     ["Blindness/Deafness", 2, "D", "chase", "One dragon, Con save (+13 Flash, +11 Vistalancer): blinded, but blindsight 60 ft. keeps it in the fight at Close. At Near or Far it loses the ship: that dragon falls one band behind."],
     ["Calm Emotions", 2, "D A*", "chase", "Cha save. Suppresses the dragons' hostility: a calmed dragon stops chasing until it is attacked or the spell ends. Concentration."],
