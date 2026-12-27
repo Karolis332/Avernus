@@ -377,7 +377,7 @@
       "arkhan-the-cruel": Object.assign({}, base("arkhan-the-cruel"), {
         tactics: [
           "Session 14. He has lost two dragons to this party and will not lose a third to haste. He bought Mahadi's three clauses a day before the party arrived and now he waits out in the dark winds beyond the Emporium, on Vermilius, with Krull on Obatala and Slarkas, for the party to leave. He cannot come close: the Mirror's escort keeps him at a distance. All the party has had of him is dark winds and howling near the Emporium (told at the end of Session 13).",
-          "He cannot come close to the Emporium or the Mirror: the Mirror's escort keeps him at a distance. He ambushes the party as they leave, the moment they are past the Mirror's reach, on the ship or on foot (see The Bell: The Ambush).",
+          "He cannot come close to the Emporium or the Mirror: the Mirror's escort keeps him at a distance. If they go to the Mirror he waits for them to leave the shelf. If they go out anywhere else, he ambushes them the moment they are past the Mirror's reach (see The Bell: Two Ways Out).",
           "If the debt was called and Or'Henn walked to the ward's edge: Arkhan makes Tiamat's offer himself, politely, the Pull save at DC 10 + Pull + 2. He does not grab him. He wants him to ask.",
           "At the Mirror he lands only if the party is below half strength or when they leave the shelf. He lands behind them, between them and the ship. Krull casts blade barrier across the way back. Slarkas takes the sky; Obatala, the ground; Arkhan fights from Vermilius's back, and she stays close to Or'Henn.",
           "Rigorath's escort will not let him near the glass. He does not care about the glass. 'The druid and the priest. The rest of you, I have no further use for.' Still true.",
@@ -679,12 +679,16 @@
             "Bounty hunters from the floor: a warlord's captain and two cambions. They follow the riders and loot what the riders kill.",
             "The ice road to the Mirror is empty: Vermilius is with Arkhan. Her Honeyed Voice comes on the wind instead, out of the howling (a Pull save for Or'Henn before they leave)."
           ] },
-          { t: "h", text: "The Ambush (DM, at the table)" },
-          { t: "p", text: "Arkhan cannot come close while the party is by the Mirror, so he waits in the dark winds and {@b ambushes them as they leave}, the moment they are past the Mirror's reach. However they go, on the ship or on foot, the howling closes in and the dragons come out of it. Run {@scene blood-on-the-ice|encounter D, Arkhan's Moment}, with all four: Arkhan on Vermilius, Krull on Obatala, Slarkas." },
+          { t: "h", text: "Two Ways Out (DM, at the table)" },
+          { t: "table", caption: "The party is still at the Emporium. Arkhan cannot come close to it or to the Mirror.", head: ["Choice", "What happens"], rows: [
+            ["{@b Go to the Mirror}", "Safe from Arkhan on the way: the road stays inside the Mirror's reach. The howling follows at a distance. He waits for them to leave the shelf afterwards ({@scene blood-on-the-ice|encounter D})."],
+            ["{@b Fight Arkhan}", "They go out into the dark winds, anywhere but the Mirror. The moment they are past its reach, the ambush below. Run {@scene blood-on-the-ice|encounter D, Arkhan's Moment} with all four: Arkhan on Vermilius, Krull on Obatala, Slarkas."]
+          ] },
+          { t: "h", text: "The Ambush (if they go out to fight)" },
           { t: "read", text: "The howling you have heard all night stops. For a breath there is no wind at all. Then the dark comes apart: a black shape drops out of it, a white one behind, and a green one gliding low and close, with a rider on its back who raises a rotting hand in greeting." },
           { t: "list", items: [
             "{@b On the ship (in the air):} Slarkas dives on the deck first (acid, then Lance Dive, then up). Obatala comes alongside and Krull casts blade barrier across the deck. Vermilius flies level with the rail; Arkhan steps onto the deck to reach Or'Henn and Drenwal. Track the ship on the {@b ⛵ Chase} tracker; the cannons and Overdrive are the party's answer.",
-            "{@b On foot:} the Frozen River map below. Slarkas dives down the channel, Obatala blocks one end, Vermilius lands near Or'Henn.",
+            "{@b On foot:} the Snowy Avernus map (in {@scene blood-on-the-ice|Blood on the Ice}). Slarkas stays in the air, Obatala lands to cut them off from the ship, Vermilius lands near Or'Henn.",
             "{@b Perception DC 18} (or passive) in the last minute before: someone notices the howling has stopped. Whoever notices is not surprised.",
             "{@b Vermilius speaks before she strikes:} 'He is tired, your druid. I could carry him. Just ask.' Arkhan wants Or'Henn to ask, not to die. If he asks out loud, go to {@scene arkhans-gambit|Arkhan's Gambit}.",
             "{@b If it turns:} Arkhan teleports home with Krull and whoever is standing. He has already lost two dragons to this party."
@@ -702,14 +706,15 @@
           ] },
           { t: "h", text: "Three Ways to the Mirror" },
           { t: "table", caption: "The ice road", head: ["Way", "Time", "What they meet"], rows: [
-            ["{@b Fly}, the Lady Vengeance over the ice", "3 hours", "The ambush, in the air, once the ship is past the Mirror's reach (see The Ambush above)."],
-            ["{@b Walk}, the ship hidden on the Styx", "8 hours across glare ice", "Open ground under three dragons: this is what Arkhan has waited for. He follows and strikes when they are tired or split (run Arkhan's Moment on the road, Frozen River map). The party that reaches the shelf arrives one long rest short of the fight."],
+            ["{@b Fly}, the Lady Vengeance over the ice", "3 hours", "Nothing: the way to the Mirror stays inside its reach. The dragons shadow the ship in the dark winds and wait for the party to leave the shelf."],
+            ["{@b Walk}, the ship hidden on the Styx", "8 hours across glare ice", "Safe from Arkhan (inside the Mirror's reach), but the howling is close all the way. The party arrives tired: one long rest short of the fight."],
             ["{@b Skip the Mirror}", "Straight to the Scab road, Session 15", "Dumal's clock keeps ticking (+1 at the end of the session). The siege comes to the ship, wherever it is, with the Ravager available. Maelys follows the party; Glasya's bid comes on the road."]
           ] },
-          { t: "map", id: "frozen-river-15x30", title: "The ice road, if they walk (Arkhan's dragons above)", note: "Stand-in. The party walks the wide frozen channel on the right, between 20-foot ice walls. If Arkhan strikes here: Slarkas dives down the channel, Obatala lands at one end to block it, Vermilius (Arkhan riding) lands on the narrow ledge on the left near Or'Henn. The +10 ft. and +5 ft. blocks are cover." },
-          { t: "p", text: "{@b If the party leaves before the bell,} the riders follow the Styx and are half a day behind; Arkhan does not wait for them: he ambushes as soon as the party is past the Mirror's reach. {@b If they leave at the bell,} run the gangplank: narzugons at the plank, Slarkas over the deck, the ship's cannons, and Overdrive if they have a coin left. Obatala lands on the jetty only if Or'Henn is on it." },
+          { t: "map", id: "frozen-river-15x30", title: "The ice road, if they walk (the howling above)", note: "Stand-in. The party walks the wide frozen channel on the right, between 20-foot ice walls. Arkhan does not strike here: the road is inside the Mirror's reach. Vermilius's voice may come down the channel on the wind." },
+          { t: "p", text: "{@b If the party leaves before the bell,} the riders follow the Styx and are half a day behind; if they go anywhere but the Mirror, Arkhan ambushes as soon as they are past its reach. {@b If they leave at the bell,} run the gangplank: narzugons at the plank, Slarkas over the deck, the ship's cannons, and Overdrive if they have a coin left. Obatala lands on the jetty only if Or'Henn is on it." },
           { t: "choices", prompt: "Next", items: [
             { label: "The Mirror", goto: "the-glass-that-sings" },
+            { label: "They go out to fight Arkhan", goto: "blood-on-the-ice" },
             { label: "They skip it: the Scab road", goto: "ending" }
           ] }
         ]
