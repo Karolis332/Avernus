@@ -743,18 +743,36 @@
             "{@b Insight DC 18} (anyone who talked to the informant, or thinks back on it): the location was too easy. He was paid to say it. Whoever succeeds knows it is a trap; the party can still go, on its own terms.",
             "{@b Asking the informant} straight out, with a soul coin on the table: he admits the location was 'commissioned'. He will not say by whom. He does not need to."
           ] },
+          { t: "h", text: "Picking Off Obatala" },
+          { t: "p", text: "{@c obatala|Obatala} is not in the hollow: she is {@b scouting in the clouds}, wide circles round the Emporium, with {@c krull|Krull} on her back. The party plans to draw her away from the pack and fight her alone. This is a good plan: she is the slowest thinker of the crew, and she follows Krull, not Arkhan." },
+          { t: "table", caption: "Drawing her off", head: ["Lure", "Check", "What it does"], rows: [
+            ["{@b Bait she cannot leave alone:} cold, snow, something that hurt Krull, a face she remembers", "Deception or Performance DC 16 (advantage if it involves real snow or ice)", "She comes down to look, alone. Krull lets her: he is curious too."],
+            ["{@b A wounded-looking target} on open ice: one PC or Moonkite, apparently alone", "Deception DC 18 (her passive Perception is 23)", "She dives. Krull calls it in only if the fight lasts past round 3."],
+            ["{@b The ship}, slow and low, as if damaged", "Helm check DC 15 to fly it convincingly", "She shadows it, then attacks when it seems to falter. The cannons get the first volley."],
+            ["{@b The orb of dragonkind}", "Arcana DC 18 to aim the call at one dragon", "It calls her alone, but every evil dragon nearby feels it. Arkhan knows within a minute."]
+          ] },
+          { t: "list", items: [
+            "{@b How long she is alone:} far enough (a mile or more from the hollow) and the pack does not hear it. The fight is hers alone until {@b Krull sends word}: he will on his turn once Obatala is bloodied (Sending, or a signal). The rest of the crew arrives {@b 3 rounds} later, or never if the party has silenced Krull (Counterspell, a grapple, knocked off).",
+            "{@b Krull is the key.} Obatala fights for Krull and flees with Krull. Knock Krull off her back, or take him, and she turns wild: she fights to get him back, no matter what.",
+            "{@b If she wins or runs:} she goes straight back to the hollow, and the trap knows the party is coming."
+          ] },
+          { t: "encounter", id: "obatala-alone", title: "Obatala, Alone", combatants: [
+            { c: "obatala", n: 1 }, { c: "krull", n: 1 }
+          ], notes: "Obatala (CR 18, 287 HP, AC 19) with Krull on her back. Krull casts from the saddle; Rider's Wing redirects attacks on Krull to her. She opens with Frightful Presence and Cold Breath (DC 20, 14d8), lands to make Rimeground, and uses Wing Attack to get airborne when surrounded. Krull: blade barrier, then spirit guardians, and he calls the pack when she is bloodied. Alone she is a hard fight for the party plus Veska, Lucan and Moonkite, not a deadly one; see the note below to make her tougher." },
+          { t: "note", title: "Is she upscaled? Yes", text: "Obatala is an elder adult white, already buffed above the Monster Manual's adult white: CR 18 (book CR 13), 287 hit points (book 200), AC 19 (book 18), bite +13 with extra cold, Cold Breath DC 20 for 14d8, Legendary Resistance 2/day, plus homebrew Rimeground, Wingover and Rider's Wing. She was built when the party was level 12 and checked again at 14. Fighting alone, with Krull, she is a hard fight, not a deadly one. {@b To make her the main event:} raise her to 350 hit points, give her Legendary Resistance 3/day, and let Cold Breath recharge on 4-6." },
+          { t: "map", id: "snowy-avernus-30x30", title: "Obatala, alone on the ice", note: "Stand-in for open ice a mile or more from the hollow. She comes down where the bait is. The icy water is hers: she swims and burrows. The lava pit is where she will not go." },
           { t: "h", text: "The Trap" },
           { t: "list", items: [
             "{@b Where:} a hollow between two ridges of black ice, a mile out. The wind circles in it, which is the howling.",
             "{@b The bait:} {@c arkhan-the-cruel|Arkhan} sits alone on a block of ice in the middle of the hollow, in plain view, the Hand of Vecna resting on his knee. He wants them to see him.",
             "{@c mirelle|Vermilius} lies flat in the snow behind the near ridge, white with frost, to close the way back.",
-            "{@c obatala|Obatala} is buried in the snow at the far end of the hollow, with {@c krull|Krull} under his wing. Krull has the blade barrier ready.",
+            "{@c obatala|Obatala} and {@c krull|Krull} are not here: they are scouting in the clouds (Picking Off Obatala, above). If nothing has happened to them, they come back to the hollow 2 rounds into the fight.",
             "{@c skarrix|Slarkas} is high in the dark winds above, out of sight, waiting to dive.",
             "{@b Optional:} {@c torogar-steelfist|Torogar Steelfist}, Arkhan's minotaur bodyguard, back from the road. Leave him out unless you want it harder."
           ] },
           { t: "table", caption: "Walking in", head: ["How they come", "What happens"], rows: [
-            ["{@b Straight in}, believing the tip", "Arkhan is the one who gets the surprise round. When the party is in the hollow: Vermilius rises behind them, Obatala and Krull burst from the snow, Slarkas dives."],
-            ["{@b Knowing it is a trap}, careful", "Perception DC 17 on the ridge spots the frost-covered shape of Vermilius, or Obatala's breath steaming from the snow. Spot one and nobody is surprised. Spot both and the party can strike first at whichever they choose."],
+            ["{@b Straight in}, believing the tip", "Arkhan is the one who gets the surprise round. When the party is in the hollow: Vermilius rises behind them and Slarkas dives. Obatala and Krull arrive from the clouds on round 2."],
+            ["{@b Knowing it is a trap}, careful", "Perception DC 17 on the ridge spots the frost-covered shape of Vermilius. Spot her and nobody is surprised, and the party can strike first."],
             ["{@b A plan of their own}", "Come from the far side, send a decoy into the hollow, or come on the ship: no surprise either way. Reward a good plan with the first blow."],
             ["{@b On the ship}", "Slarkas sees her leave the Mirror's reach and the whole crew rises to meet her in the air. No surprise. Run the ship notes below."]
           ] },
@@ -769,8 +787,8 @@
           ] },
           { t: "encounter", id: "arkhans-ambush", title: "Arkhan's Trap", combatants: [
             { c: "arkhan-the-cruel", n: 1 }, { c: "mirelle", n: 1 }, { c: "krull", n: 1 }, { c: "obatala", n: 1 }, { c: "skarrix", n: 1 }
-          ], notes: "Add Torogar only if he is here (+ torogar-steelfist). If the party walked in believing the tip, the crew gets a surprise round. Slarkas dives first (acid on the biggest group, Lance Dive, back up; he does not land). Krull, from under Obatala's wing: blade barrier across the way back, then spirit guardians. Obatala rises and breathes. Vermilius closes from behind and stays near Or'Henn. Arkhan fights in the middle and lets them come to him. Five big enemies is deadly for three level-14 PCs plus Veska, Lucan and Moonkite: let the dragons pull back when bloodied. Arkhan teleports out with Krull if it turns, or once the cure is drunk." },
-          { t: "map", id: "snowy-avernus-30x30", title: "Arkhan's trap, a mile out", note: "Stand-in for the hollow. Arkhan alone in the middle. Vermilius under frost by the edge nearest the Emporium (behind the party as they come in). Obatala and Krull in the snow by the icy water. Slarkas in the air. Krull's blade barrier runs from the 20-foot hole to the lava pit (5d10 fire) and cuts the way back." },
+          ], notes: "Add Torogar only if he is here (+ torogar-steelfist). If the party walked in believing the tip, the crew gets a surprise round. Slarkas dives first (acid on the biggest group, Lance Dive, back up; he does not land). Obatala and Krull arrive on round 2 unless the party already dealt with them (drop them from the tracker then). Krull: blade barrier across the way back, then spirit guardians. Vermilius closes from behind and stays near Or'Henn. Arkhan fights in the middle and lets them come to him. Five big enemies is deadly for three level-14 PCs plus Veska, Lucan and Moonkite: let the dragons pull back when bloodied. Arkhan teleports out with Krull if it turns, or once the cure is drunk." },
+          { t: "map", id: "snowy-avernus-30x30", title: "Arkhan's trap, a mile out", note: "Stand-in for the hollow. Arkhan alone in the middle. Vermilius under frost by the edge nearest the Emporium (behind the party as they come in). Obatala and Krull come in from the clouds on round 2, landing by the icy water. Slarkas in the air. Krull's blade barrier runs from the 20-foot hole to the lava pit (5d10 fire) and cuts the way back." },
           { t: "list", items: [
             "{@b If they come on the ship:} Slarkas dives on the deck, Obatala comes alongside and Krull's blade barrier goes across the deck, Vermilius flies level with the rail and Arkhan steps aboard (which brings his blood within reach). Track the ship on the {@b ⛵ Chase} tracker. New hull: AC 19, threshold 20, and Shock the Rails for anything that lands on her.",
             "{@b XP} (DM's call): everyone from their stat blocks; Arkhan at half if he is driven off rather than killed. Torogar is 13,000."
