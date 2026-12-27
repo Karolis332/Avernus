@@ -469,16 +469,17 @@
         blocks: [
           { t: "p", text: "Session 13 ended near the Wandering Emporium with the party two dragons up, one amnizu down and the Stygian Dock on fire behind them. This session is three places and one night: {@b the Emporium} under Mahadi's truce (the floor, the dens, and Arkhan's deal), {@b the ice road}, and {@b the Mirror of Mephistar}, where everyone who wants a Bhaalspawn turns up at once. The Scab is {@b Session 15}." },
           { t: "note", title: "Before play: press Record", text: "Header button {@b 🎙 Record}: start it before the recap and leave that window open. Fights run in the app's tracker are stamped by themselves. For a fight run by hand, press {@b Fight starts} and {@b New round} on the Record page. The fight films are built from this recording." },
+          { t: "note", title: "Where we are now (updated at the table, 2026-12-27)", text: "{@b The shopping is done} and the party is getting ready to leave the Emporium. {@b Arkhan's deal and the bell were never brought in}: skip {@scene the-deal-arkhan-made|The Deal}, and ignore the bell and clause rows below. {@b Outside:} Arkhan on Vermilius and Slarkas wait in the dark winds; the party has only heard howling. Obatala is scouting in the clouds with Krull on her back. {@b The informant} told the party the cure (true: Or'Henn drinks Arkhan's blood, taken by force; Arkhan gave him the curse) and where Arkhan hides, a mile out (planted by Arkhan: it is a trap). {@b The party's plan:} lure Obatala away and fight her alone, then go after Arkhan. {@b Bought tonight:} the full hull track for the Lady Vengeance (AC 19, 400 HP, threshold 20, Shock the Rails), and the stalls were restocked (Fresh off the caravan shelves). {@b Obatala} is now 350 HP with Legendary Resistance 3/day. {@b Torogar} is optional. All of it is in {@scene the-bell|Leaving the Emporium}." },
           { t: "h", text: "Before Play: Numbers to Set" },
           { t: "table", caption: "Not yet recorded from Session 13. Ask the table at the recap, or take the default.", head: ["What", "Default if you do not decide", "Where it bites tonight"], rows: [
             ["{@b Kreeg's fate}", "Alive: dropped into the barge's hold by his Escape Clause. Ask the players what they did with him.", "A living signer can unsign Elturel's contract (the Mirror's first answer). The 'Void it' counter to clause 1 needs his Ledger or a copy sworn by its signer."],
             ["{@b Kreeg's cabin}", "Taken, if they searched the barge: Kreeg's Ledger, the High Overseer's Ring, the contract copy, 30 soul coins.", "The Ledger returns one memory a day (Ninefingers' table takes them). The coins are tonight's budget."],
             ["{@b Lulu}", "Taken by Zariel's riders at the end of Session 12; held in the Basalt Citadel.", "Who objects to soul coins at the Mirror (Lulu or Moonkite), the hag's interest in her memories, the Mirror's answer to 'Where is Lulu?'."],
-            ["{@b Or'Henn's Pull and gold scales}", "Read them off the Curse tracker (header button 🐉 Curse). If it was never set, set it now.", "Three Pull saves tonight: Vermilius (on the wind), the hag's card, Arkhan at the ward's edge (DC 10 + Pull + 2). Pull 6 or higher adds +2 to the hunt roll."],
-            ["{@b Soul coins}", "Count them aloud with the players.", "The debt (15), hours of bell (2 each), Mirror answers (5 each), the Soul Pit. The best counters cost coins the dens also want."],
-            ["{@b The ship's hit points}", "Read them off the Chase tracker (⛵ Chase). After the sky chase the DM's word was 'badly damaged'.", "Only if the bell catches her moored (clause 3) or the hunt finds her."],
+            ["{@b Or'Henn's Pull and gold scales}", "Read them off the Curse tracker (header button 🐉 Curse). If it was never set, set it now.", "Pull saves tonight: Vermilius (on the wind, and again in the fight), the hag's card, and Arkhan if he gets to talk. If Or'Henn drinks Arkhan's blood, the curse ends and Pull drops to 0."],
+            ["{@b Soul coins}", "Count them aloud with the players.", "Mirror answers (5 each), the Soul Pit, and whatever the shopping left. The shopping is done: count what is left."],
+            ["{@b The ship's hit points}", "Read them off the Chase tracker (⛵ Chase). The hull upgrades raised her maximum to 400; repairs bought at the Forge count too.", "If they take her into the fight with Arkhan's crew, or the hunt finds her. AC 19, threshold 20, Shock the Rails 3/fight."],
             ["{@b Zariel's fortress}", "Roll 1d4 now: the days it stays crippled.", "When it can fly it hunts the ship. That is the clock for Session 15."],
-            ["{@b The bell}", "Dawn, 10 hours after arrival.", "The time limit of the Emporium half."],
+            ["{@b The bell}", "Not used tonight.", "Never brought in at the table. Skip it."],
             ["{@b Dumal's clock}", "4 of 6.", "At 6 the Ravager is available. Below it, only the Slayer, unless Drenwal draws the sigil in Maelys's blood while Dumal stands."],
             ["{@b Drenwal's meters}", "Bhaal's Claim, Gargauth's Bargain, Watch Marks and Blood Marks as last written; the result of his Gasp save from Session 13.", "They decide Tier III (Severed Blood or Ascendant) and they move with every bid he hears."],
             ["{@b The heads and the staff}", "Heads on the prow, unsalted. The staff's brass plate: ask Or'Henn's player.", "Heads on the prow: +2 to the hunt roll. The brass plate: +5."],
@@ -488,12 +489,12 @@
           { t: "read", text: "You came out of the Crypt on a Word of Recall and the Lady Vengeance ran for her life with two dragons on her tail. Then she turned. Flash, the red, is a head on your prow. Vistalancer, the blue, is the other one. You burned soul coins to outrun the news and raided the Stygian Dock on the way past, and the fortress that was refuelling there is not refuelling any more. Thavius Kreeg caught you in a gorge half a day short of here, and you beat him. Now the fog thins, and there is a city on war machines parked on the Styx bank, lanterns lit, and a hum under the market noise like a tuning fork the size of a cathedral. The Wandering Emporium. Everybody here would like to kill you, and nobody can." },
           { t: "h", text: "The Clocks" },
           { t: "table", caption: "Running clocks (set the numbers before play)", head: ["Clock", "State", "What it does"], rows: [
-            ["{@b The bell}", "Default: dawn, about 10 hours after arrival. Mahadi sells delay by the hour.", "When it rings the Emporium folds and the truce with it. See {@scene the-bell|The Bell}."],
-            ["{@b Arkhan's hunt}", "Arkhan on Vermilius, Krull on Obatala, Slarkas: out in the dark winds near the Emporium, kept at a distance by the Mirror. The party has only heard howling.", "No roll while the party is inside the wards. Hunt roll (survivors) every 8 hours the ship sits anywhere else."],
+            ["{@b The bell}", "Not used tonight.", "Never brought in at the table. The party leaves when it chooses."],
+            ["{@b Arkhan's crew}", "Arkhan on Vermilius and Slarkas in the hollow a mile out (his trap). Obatala with Krull scouting in the clouds. Torogar optional.", "Kept away from the Emporium and the Mirror. The party plans to pick off Obatala, then go after Arkhan: {@scene the-bell|Leaving the Emporium}."],
             ["{@b Zariel}", "Fortress crippled 1d4 days (roll now). Three narzugons at the jetty. Writ of Hunt posted: 100 SC the ship, 20 a head, 50 the druid alive.", "The riders act when the wards fall. The bounty makes the floor's hunters friendly in a way that is not."],
             ["{@b The heads}", "Spoil about now without gentle repose, salt (Burney, 1 SC each) or a cold ship.", "Spoiled heads are still proof; they are no longer a sale."],
             ["{@b Dumal's Ascension}", "DM's number (the Compass estimates 4 of 6). Going to the Mirror tonight is 'acting against him' and stops the session tick.", "At 6 the Ravager is available to him. At less, only the Slayer."],
-            ["{@b Or'Henn's Pull}", "As recorded after Session 13.", "Vermilius on the wind, the hag's card, Arkhan at the ward's edge: three saves tonight if the party walks into all of them."]
+            ["{@b Or'Henn's Pull}", "As recorded after Session 13.", "Vermilius on the wind and in the fight, the hag's card, Arkhan if he talks. Arkhan's blood, drunk by Or'Henn, ends the curse."]
           ] },
           { t: "h", text: "What They Carry" },
           { t: "list", items: [
@@ -560,8 +561,8 @@
           { t: "steps", items: [
             "{@scene two-heads-on-the-prow|Arrival}: Mahadi's welcome, the riders at the jetty, the first clue.",
             "{@scene the-floor|The floor}: shops, dens, brokers. Let the players roll dice for an hour. Seed the clues.",
-            "{@scene the-deal-arkhan-made|The deal}: the puzzle. Three clauses, three counters, or the consequences.",
-            "{@scene the-bell|Leaving the Emporium}: the road to the Mirror, or Arkhan's ambush.",
+            "{@scene the-deal-arkhan-made|The deal}: not used tonight; skip it.",
+            "{@scene the-bell|Leaving the Emporium}: the road to the Mirror, or the hunt: pick off Obatala, then Arkhan's trap and the cure.",
             "{@scene the-glass-that-sings|The Mirror}: the shelf, the escort, the price, the answers.",
             "{@scene each-devil-wants-a-bhaalspawn|The auction}: Dumal out of the glass, Maelys down the crag, the bids.",
             "{@scene the-third-sigil|The third sigil}: Drenwal's final seal, if he takes it.",
