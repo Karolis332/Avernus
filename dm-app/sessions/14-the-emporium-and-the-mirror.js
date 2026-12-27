@@ -734,38 +734,45 @@
             "{@b At the Mirror,} Arkhan waits. When the party leaves the shelf, or drops below half strength, he comes: {@scene blood-on-the-ice|Blood on the Ice, encounter D}."
           ] },
           { t: "h", text: "Path 2: Hunt Arkhan (the informant's tip)" },
-          { t: "p", text: "The {@b bone devil informant} told the party where the howling comes from: Arkhan and his dragons are {@b hiding out about a mile away}, past the Mirror's reach. The party is going to find them. This is the party's ambush, if they do it well." },
-          { t: "h", text: "The Hideout" },
-          { t: "list", items: [
-            "{@b Where:} a hollow between two ridges of black ice, a mile out, where the dark winds come from. The wind circles in it and never leaves, which is the howling.",
-            "{@c arkhan-the-cruel|Arkhan} sits on a block of ice, the Hand of Vecna resting on his knee, talking quietly to {@c mirelle|Vermilius}, who lies curled round him.",
-            "{@c krull|Krull} kneels at a small fire of green flame, praying to Tiamat. {@c obatala|Obatala} lies half-buried in the snow beside him, asleep, or seeming to be.",
-            "{@c skarrix|Slarkas} is the watch: he circles high over the hollow in the dark winds, round and round.",
-            "{@b Optional:} {@c torogar-steelfist|Torogar Steelfist}, Arkhan's minotaur bodyguard, arrived from the road tonight. Leave him out unless you want the fight harder."
-          ] },
-          { t: "h", text: "Getting Close" },
-          { t: "table", caption: "A mile in the dark winds", head: ["Way", "What happens"], rows: [
-            ["{@b On foot}, about 20 minutes", "Group Stealth against {@b Slarkas's passive Perception (21)}. The howling covers sound: advantage on the checks. Pass without trace (+10) all but guarantees it. Moonkite's glow must be hidden. {@b Success:} the party reaches the ridge unseen and gets a surprise round. {@b Failure:} Slarkas sees them 300 ft. out and screams; no surprise, and the dragons are up."],
-            ["{@b On the ship}", "No way to hide her. Slarkas sees her as she leaves the Mirror's reach. No surprise. The crew meets her in the air: run the ship rules below."],
-            ["{@b A distraction}", "Something that draws Slarkas off (a decoy, an illusion, the Abyssal chickens, a flare away from the hollow): one round of him looking the wrong way, and advantage on the stealth check."]
+          { t: "p", text: "The {@b bone devil informant} told the party two things. {@b One is true, one is Arkhan's.}" },
+          { t: "table", caption: "What the informant said", head: ["The tip", "The truth"], rows: [
+            ["{@b The cure:} to lift the curse, Or'Henn must drink blood {@b taken by force} from the one who gave it to him.", "{@b True.} Arkhan laid the curse on Or'Henn (Session 9). His blood, drawn in a fight and drunk by Or'Henn, ends it. The informant sold this honestly: he sells to everyone. Arkhan does not know the party knows."],
+            ["{@b The place:} Arkhan and his dragons are hiding out about a mile away.", "{@b Arkhan planted it.} He paid the informant to pass it on. The 'hideout' is a trap he has set past the Mirror's reach, and he is waiting for them."]
           ] },
           { t: "list", items: [
-            "{@b Perception DC 15} on the ridge: Obatala's eyes are open. He is awake. (If nobody notices, he is surprised anyway if the party is.)",
-            "{@b Insight DC 18} if anyone thinks about the informant: he sells to everyone. A party that did not pay him for silence may find Arkhan expecting them: no surprise, and Arkhan speaks first ('You took your time.')."
+            "{@b Insight DC 18} (anyone who talked to the informant, or thinks back on it): the location was too easy. He was paid to say it. Whoever succeeds knows it is a trap; the party can still go, on its own terms.",
+            "{@b Asking the informant} straight out, with a soul coin on the table: he admits the location was 'commissioned'. He will not say by whom. He does not need to."
           ] },
-          { t: "read", text: "Below the ridge the wind turns in a slow circle, and the howling is just the sound it makes. In the hollow, a green dragon lies curled around a tall dragonborn in black plate. A squat priest kneels at a green fire. Something white and very large sleeps in the snow beside him. High above, a black shape turns, and turns, and turns." },
-          { t: "h", text: "Arkhan, Hunted" },
+          { t: "h", text: "The Trap" },
           { t: "list", items: [
-            "{@b He is pleased.} Being hunted by this party is a compliment. If he gets a word in before the first blow, he talks: 'Two of mine, and now you come for the rest. Good. The druid first, then.'",
-            "{@b He still wants Or'Henn to ask.} Vermilius stays near Or'Henn and speaks before she strikes: 'He is tired, your druid. I could carry him. Just ask.' If Or'Henn asks any dragon for help out loud: {@scene arkhans-gambit|Arkhan's Gambit}.",
-            "{@b If it turns:} Arkhan teleports home with Krull and whoever is standing. He has already lost two dragons to this party; he will not lose the rest here."
+            "{@b Where:} a hollow between two ridges of black ice, a mile out. The wind circles in it, which is the howling.",
+            "{@b The bait:} {@c arkhan-the-cruel|Arkhan} sits alone on a block of ice in the middle of the hollow, in plain view, the Hand of Vecna resting on his knee. He wants them to see him.",
+            "{@c mirelle|Vermilius} lies flat in the snow behind the near ridge, white with frost, to close the way back.",
+            "{@c obatala|Obatala} is buried in the snow at the far end of the hollow, with {@c krull|Krull} under his wing. Krull has the blade barrier ready.",
+            "{@c skarrix|Slarkas} is high in the dark winds above, out of sight, waiting to dive.",
+            "{@b Optional:} {@c torogar-steelfist|Torogar Steelfist}, Arkhan's minotaur bodyguard, back from the road. Leave him out unless you want it harder."
           ] },
-          { t: "encounter", id: "arkhans-ambush", title: "Arkhan's Hideout", combatants: [
+          { t: "table", caption: "Walking in", head: ["How they come", "What happens"], rows: [
+            ["{@b Straight in}, believing the tip", "Arkhan is the one who gets the surprise round. When the party is in the hollow: Vermilius rises behind them, Obatala and Krull burst from the snow, Slarkas dives."],
+            ["{@b Knowing it is a trap}, careful", "Perception DC 17 on the ridge spots the frost-covered shape of Vermilius, or Obatala's breath steaming from the snow. Spot one and nobody is surprised. Spot both and the party can strike first at whichever they choose."],
+            ["{@b A plan of their own}", "Come from the far side, send a decoy into the hollow, or come on the ship: no surprise either way. Reward a good plan with the first blow."],
+            ["{@b On the ship}", "Slarkas sees her leave the Mirror's reach and the whole crew rises to meet her in the air. No surprise. Run the ship notes below."]
+          ] },
+          { t: "read", text: "Below the ridge the wind turns in a slow circle, and the howling is only the sound it makes. In the middle of the hollow, alone on a block of ice, sits a tall dragonborn in black plate, his left hand black and withered on his knee. He looks up, straight at you, as if he has been watching that exact spot on the ridge all night. He smiles. 'There you are.'" },
+          { t: "h", text: "The Cure, in the Fight" },
+          { t: "list", items: [
+            "{@b Taking the blood:} any hit on Arkhan with a piercing or slashing weapon (or a bite or claw) draws blood. Catching it takes an object interaction from a creature next to him, with a vial, a cup or the weapon itself held level. A blade wet with his blood counts until the end of the next turn.",
+            "{@b Drinking it:} Or'Henn uses an action to drink. It must be Arkhan's blood, taken by force. Blood he offers does nothing.",
+            "{@b What happens:} the curse ends. Tiamat's visions stop; Or'Henn's Pull drops to 0 (gold scales already spent stay spent). Every dragon present feels it: Tiamat screams through them, and on their next turn each has disadvantage on its first attack.",
+            "{@b Arkhan, after:} once he understands what they did, he stops trying to capture Or'Henn. He wants him dead. He fights the rest of the round, then teleports out with Krull: this was his only plan for freeing his queen, and it is gone.",
+            "{@b Before that:} Arkhan still wants Or'Henn to ask. Vermilius stays near Or'Henn and speaks before she strikes: 'He is tired, your druid. I could carry him. Just ask.' If Or'Henn asks any dragon for help out loud: {@scene arkhans-gambit|Arkhan's Gambit}."
+          ] },
+          { t: "encounter", id: "arkhans-ambush", title: "Arkhan's Trap", combatants: [
             { c: "arkhan-the-cruel", n: 1 }, { c: "mirelle", n: 1 }, { c: "krull", n: 1 }, { c: "obatala", n: 1 }, { c: "skarrix", n: 1 }
-          ], notes: "Add Torogar only if he is here tonight (+ torogar-steelfist). With surprise, the party's first round is free: Obatala and Krull are on the ground, Arkhan sitting. Round 1 for the crew: Slarkas dives (acid breath on the biggest group, then Lance Dive, then back up; he does not land). Krull: blade barrier across the party's way back, then spirit guardians. Obatala rises and breathes. Vermilius goes to Or'Henn and stays there; Arkhan fights from her back or steps off for Drenwal. Five big enemies is deadly for three level-14 PCs plus Veska, Lucan and Moonkite: let the dragons pull back when bloodied." },
-          { t: "map", id: "snowy-avernus-30x30", title: "Arkhan's hideout, a mile out", note: "Stand-in for the hollow. Arkhan and Vermilius in the middle; Krull's green fire and Obatala by the icy water; Slarkas in the air. The party comes over the edge of the map nearest the Emporium. Krull's blade barrier runs from the 20-foot hole to the lava pit (5d10 fire) and cuts the way back." },
+          ], notes: "Add Torogar only if he is here (+ torogar-steelfist). If the party walked in believing the tip, the crew gets a surprise round. Slarkas dives first (acid on the biggest group, Lance Dive, back up; he does not land). Krull, from under Obatala's wing: blade barrier across the way back, then spirit guardians. Obatala rises and breathes. Vermilius closes from behind and stays near Or'Henn. Arkhan fights in the middle and lets them come to him. Five big enemies is deadly for three level-14 PCs plus Veska, Lucan and Moonkite: let the dragons pull back when bloodied. Arkhan teleports out with Krull if it turns, or once the cure is drunk." },
+          { t: "map", id: "snowy-avernus-30x30", title: "Arkhan's trap, a mile out", note: "Stand-in for the hollow. Arkhan alone in the middle. Vermilius under frost by the edge nearest the Emporium (behind the party as they come in). Obatala and Krull in the snow by the icy water. Slarkas in the air. Krull's blade barrier runs from the 20-foot hole to the lava pit (5d10 fire) and cuts the way back." },
           { t: "list", items: [
-            "{@b If they come on the ship:} Slarkas dives on the deck, Obatala comes alongside and Krull's blade barrier goes across the deck, Vermilius flies level with the rail and Arkhan steps aboard. Track the ship on the {@b ⛵ Chase} tracker. New hull: AC 19, threshold 20, and Shock the Rails for anything that lands on her.",
+            "{@b If they come on the ship:} Slarkas dives on the deck, Obatala comes alongside and Krull's blade barrier goes across the deck, Vermilius flies level with the rail and Arkhan steps aboard (which brings his blood within reach). Track the ship on the {@b ⛵ Chase} tracker. New hull: AC 19, threshold 20, and Shock the Rails for anything that lands on her.",
             "{@b XP} (DM's call): everyone from their stat blocks; Arkhan at half if he is driven off rather than killed. Torogar is 13,000."
           ] },
           { t: "choices", prompt: "Next", items: [
